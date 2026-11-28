@@ -1,6 +1,6 @@
 # Glossary
 
-A single lookup for the vocabulary used across this book — Messages API parameters, Agent SDK constructs, configuration and extensions, named patterns and effects, engineering techniques, and the technical English the prose leans on without defining. Definitions are scoped to how the book uses each term; reach for the corresponding chapter when more context is needed. For `claude` CLI commands and flags, see [CLI Reference](6-cli-reference.md).
+A single lookup for the vocabulary used across this book — Messages API parameters, Agent SDK constructs, configuration and extensions, named patterns and effects, engineering techniques, and the technical English the prose leans on without defining. Definitions are scoped to how the book uses each term; reach for the corresponding chapter when more context is needed. For `claude` CLI commands and flags, see [CLI Reference](0-messages-api/09-cli-reference.md).
 
 ## Configuration & Extensions
 

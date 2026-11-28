@@ -10,7 +10,7 @@ Choose the right execution mode based on task complexity *before* writing any co
 - **Hybrid**: plan mode for investigation, then direct execution for implementation — the plan becomes the spec.
 - If complexity is stated upfront, enter plan mode **before** any code changes.
 - **Heuristic:** if you'd ask a senior engineer to whiteboard before coding, use plan mode. If a junior could fix it from the stack trace, use direct execution.
-- For multi-phase plan-mode work, pair `--plan` with `--use-explore` so verbose discovery stays in the [Explore subagent](03-extending.md#worked-example-the-explore-subagent) and the main session preserves context for design decisions.
+- For multi-phase plan-mode work, pair `--plan` with `--use-explore` so verbose discovery stays in the [Explore subagent](04-subagents.md#use-case-explore-vs-direct) and the main session preserves context for design decisions.
 - "Plan" doesn't mean "perfect plan"; you still iterate, but with a map.
 - "Plan mode is slow" is the common objection; plan mode on a 45-file refactor is *much* faster than 2× rework.
 - Treat the rule as a default, not a ceiling: 10+ files OR multiple valid architectural approaches → plan first.

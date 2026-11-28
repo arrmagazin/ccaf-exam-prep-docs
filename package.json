@@ -1,0 +1,23 @@
+{
+  "name": "ccaf-exam",
+  "private": true,
+  "type": "module",
+  "displayName": "CCAF Exam",
+  "description": "A free study guide for the Claude Certified Architect Foundations exam",
+  "homepage": "https://ccaf-exam.web.app/",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/arrmagazin/ccaf-exam-prep-docs"
+  },
+  "scripts": {
+    "link": "arrmatura-support link-modules",
+    "postinstall": "npm run link",
+    "check:deps": "arrmatura-support check-deps",
+    "check:links": "git ls-files 'docs/*.md' | xargs bun ../../libs/arrmatura-books/scripts/check-links.ts",
+    "gates": "npm run check:deps && npm run check:links"
+  },
+  "devDependencies": {
+    "arrmatura-books": "file://../../libs/arrmatura-books",
+    "arrmatura-support": "file://../../libs/arrmatura-support"
+  }
+}
